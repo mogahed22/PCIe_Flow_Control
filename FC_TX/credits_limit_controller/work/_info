@@ -1,0 +1,89 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/eng/GP2025/RTL/FC - FSM/FC_TX/FC_gating_logic_decoder
+T_opt
+!s110 1750499658
+VbMR6W4Nha6g8>JT9m`UId0
+Z2 04 26 4 work credit_limit_controller_tb fast 0
+=1-38f3ab9a8c30-6856814a-1d9-2034
+Z3 !s124 OEM100
+o-quiet -auto_acc_if_foreign -work work
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1751211315
+VT@OTj`iNAQhnkIU9]oL]K3
+R2
+=1-38f3ab9a8c30-68615d33-cc-1948
+R3
+o-quiet -auto_acc_if_foreign -work work +acc
+R4
+n@_opt1
+R5
+vcredit_limit_controller
+Z6 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z7 !s110 1751211312
+!i10b 1
+!s100 5nl3<MM^:mW:dc8eENd3]2
+I?9oi9:bIGz5gP;H<KR3;W0
+S1
+Z8 dD:/eng/GP2025/RTL/FC - FSM/FC_TX/credits_limit_controller
+w1751210150
+8credits_limit_controller.sv
+Fcredits_limit_controller.sv
+!i122 17
+L0 1 144
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z11 !s108 1751211312.000000
+Z12 !s107 tb.sv|credits_limit_controller.sv|
+Z13 !s90 -reportprogress|300|credits_limit_controller.sv|tb.sv|
+!i113 0
+Z14 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+vcredit_limit_controller_tb
+R6
+R7
+!i10b 1
+!s100 ?fMm_g>=0Modh@d`go9o]3
+IBI^_>zn1B@InXO2LO]Z_`0
+S1
+R8
+w1751211306
+8tb.sv
+Ftb.sv
+!i122 17
+L0 4 129
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R4

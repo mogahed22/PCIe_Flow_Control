@@ -1,0 +1,420 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 2004496 bytes for Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:390), pid=12308, tid=0x0000000000002020
+#
+# JRE version: Java(TM) SE Runtime Environment (8.0_112-b15) (build 1.8.0_112-b15)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.112-b15 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000028c43aa7000):  JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=8224, stack(0x0000009883700000,0x0000009883800000)]
+
+Stack: [0x0000009883700000,0x0000009883800000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+Current CompileTask:
+C2:  68130 11574       4       javax.swing.plaf.basic.BasicLabelUI::propertyChange (70 bytes)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x0000028c484b8000 JavaThread "Trashcan" [_thread_blocked, id=9992, stack(0x0000009889c00000,0x000000988a100000)]
+  0x0000028c484b3800 JavaThread "SyntheticaAnimation 50" daemon [_thread_blocked, id=3132, stack(0x0000009885500000,0x0000009885a00000)]
+  0x0000028c484b7000 JavaThread "Image Animator 0" daemon [_thread_blocked, id=14564, stack(0x000000988a100000,0x000000988a600000)]
+  0x0000028c484b2800 JavaThread "Image Animator 3" daemon [_thread_blocked, id=14300, stack(0x0000009889700000,0x0000009889c00000)]
+  0x0000028c484b5000 JavaThread "Thread-23" [_thread_in_native, id=11772, stack(0x0000009888400000,0x0000009888500000)]
+  0x0000028c484b4000 JavaThread "Thread-22" [_thread_in_native, id=6220, stack(0x0000009888300000,0x0000009888400000)]
+  0x0000028c45cb7800 JavaThread "hw_ila_monitor" [_thread_blocked, id=9776, stack(0x0000009889200000,0x0000009889700000)]
+  0x0000028c45cb7000 JavaThread "Update Runs Swing Worker" [_thread_blocked, id=4876, stack(0x0000009888d00000,0x0000009889200000)]
+  0x0000028c45cb8800 JavaThread "Refresh Filesets Swing Worker" [_thread_blocked, id=7108, stack(0x0000009886900000,0x0000009886e00000)]
+  0x0000028c45cb5800 JavaThread "SyntheticaAnimation 70" daemon [_thread_blocked, id=2512, stack(0x0000009888800000,0x0000009888d00000)]
+  0x0000028c45cb3000 JavaThread "SyntheticaAnimation 25" daemon [_thread_blocked, id=19960, stack(0x0000009887e00000,0x0000009888300000)]
+  0x0000028c45cb6000 JavaThread "SyntheticaAnimation 50" daemon [_thread_blocked, id=23564, stack(0x0000009887900000,0x0000009887e00000)]
+  0x0000028c45cb1800 JavaThread "SyntheticaCleanerThread" daemon [_thread_blocked, id=7952, stack(0x0000009887400000,0x0000009887900000)]
+  0x0000028c444a0000 JavaThread "Batik CleanerThread" daemon [_thread_blocked, id=1420, stack(0x0000009885a00000,0x0000009885f00000)]
+  0x0000028c4581a000 JavaThread "AWT-EventQueue-1" [_thread_blocked, id=17832, stack(0x0000009886400000,0x0000009886900000)]
+  0x0000028c45b58800 JavaThread "Process Messages" [_thread_blocked, id=2936, stack(0x0000009885f00000,0x0000009886400000)]
+  0x0000028c45b57000 JavaThread "Thread-3" [_thread_in_native, id=2308, stack(0x0000009880000000,0x0000009881400000)]
+  0x0000028c4437e800 JavaThread "AWT-Windows" daemon [_thread_in_native, id=2784, stack(0x0000009885000000,0x0000009885500000)]
+  0x0000028c4438d800 JavaThread "AWT-Shutdown" [_thread_blocked, id=20808, stack(0x0000009884b00000,0x0000009885000000)]
+  0x0000028c4438c800 JavaThread "Java2D Disposer" daemon [_thread_blocked, id=13728, stack(0x0000009884600000,0x0000009884b00000)]
+  0x0000028c44355800 JavaThread "TimerQueue" daemon [_thread_blocked, id=19728, stack(0x0000009884100000,0x0000009884600000)]
+  0x0000028c43ab9800 JavaThread "Service Thread" daemon [_thread_blocked, id=18952, stack(0x0000009883b00000,0x0000009884000000)]
+  0x0000028c43ab1000 JavaThread "C1 CompilerThread3" daemon [_thread_blocked, id=20064, stack(0x0000009883a00000,0x0000009883b00000)]
+  0x0000028c43ab0000 JavaThread "C2 CompilerThread2" daemon [_thread_blocked, id=19396, stack(0x0000009883900000,0x0000009883a00000)]
+  0x0000028c43aad800 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=3400, stack(0x0000009883800000,0x0000009883900000)]
+=>0x0000028c43aa7000 JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=8224, stack(0x0000009883700000,0x0000009883800000)]
+  0x0000028c43aa4000 JavaThread "Attach Listener" daemon [_thread_blocked, id=23248, stack(0x0000009883200000,0x0000009883700000)]
+  0x0000028c43aa2800 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=16256, stack(0x0000009882d00000,0x0000009883200000)]
+  0x0000028c41768000 JavaThread "Finalizer" daemon [_thread_blocked, id=21536, stack(0x0000009882800000,0x0000009882d00000)]
+  0x0000028c4173d000 JavaThread "Reference Handler" daemon [_thread_blocked, id=8376, stack(0x0000009882300000,0x0000009882800000)]
+  0x0000028c2a4e5800 JavaThread "main" [_thread_blocked, id=8688, stack(0x0000009881700000,0x0000009881800000)]
+
+Other Threads:
+  0x0000028c41732000 VMThread [stack: 0x0000009882200000,0x0000009882300000] [id=19792]
+  0x0000028c43aec800 WatcherThread [stack: 0x0000009884000000,0x0000009884100000] [id=17648]
+
+VM state:at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000028c2a4e2850] Threads_lock - owner thread: 0x0000028c41732000
+[0x0000028c2a4e27d0] Heap_lock - owner thread: 0x0000028c484b8000
+
+Heap:
+ PSYoungGen      total 51712K, used 2473K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 40960K, 0% used [0x00000007bc400000,0x00000007bc400000,0x00000007bec00000)
+  from space 10752K, 23% used [0x00000007bf580000,0x00000007bf7ea698,0x00000007c0000000)
+  to   space 9728K, 0% used [0x00000007bec00000,0x00000007bec00000,0x00000007bf580000)
+ ParOldGen       total 153088K, used 45516K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c73330,0x0000000709580000)
+ Metaspace       used 61669K, capacity 62243K, committed 62720K, reserved 1103872K
+  class space    used 8527K, capacity 8670K, committed 8704K, reserved 1048576K
+
+Card table byte_map: [0x0000028c399a0000,0x0000028c39fb0000] byte_map_base: 0x0000028c361a0000
+
+Marking Bits: (ParMarkBitMap*) 0x000000006fa3a6d0
+ Begin Bits: [0x0000028c3a5a0000, 0x0000028c3d5a0000)
+ End Bits:   [0x0000028c3d5a0000, 0x0000028c405a0000)
+
+Polling page: 0x0000028c21230000
+
+CodeCache: size=245760Kb used=33570Kb max_used=33570Kb free=212189Kb
+ bounds [0x0000028c2a5e0000, 0x0000028c2c700000, 0x0000028c395e0000]
+ total_blobs=10232 nmethods=9310 adapters=827
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 67.112 Thread 0x0000028c43ab0000 nmethod 11576 0x0000028c2bfa69d0 code [0x0000028c2bfa6b80, 0x0000028c2bfa7148]
+Event: 67.129 Thread 0x0000028c43ab1000 11577       3       ui.views.c.h::dMh (71 bytes)
+Event: 67.129 Thread 0x0000028c43ab1000 nmethod 11577 0x0000028c2c465650 code [0x0000028c2c4658c0, 0x0000028c2c466690]
+Event: 67.133 Thread 0x0000028c43aad800 11578       4       sun.java2d.pipe.LCDTextRenderer::drawGlyphList (17 bytes)
+Event: 67.133 Thread 0x0000028c43aad800 nmethod 11578 0x0000028c2ad1ca90 code [0x0000028c2ad1cbe0, 0x0000028c2ad1cca8]
+Event: 67.138 Thread 0x0000028c43ab1000 11579       1       javax.swing.plaf.synth.SynthScrollBarUI::access$400 (5 bytes)
+Event: 67.138 Thread 0x0000028c43ab1000 nmethod 11579 0x0000028c2b0b2450 code [0x0000028c2b0b25a0, 0x0000028c2b0b2698]
+Event: 67.138 Thread 0x0000028c43ab1000 11580       1       javax.swing.plaf.synth.SynthScrollBarUI::access$000 (5 bytes)
+Event: 67.138 Thread 0x0000028c43ab1000 nmethod 11580 0x0000028c2c1b3350 code [0x0000028c2c1b34a0, 0x0000028c2c1b3598]
+Event: 67.547 Thread 0x0000028c43ab1000 11581       3       ui.views.x.b.s::a (1048 bytes)
+
+GC Heap History (10 events):
+Event: 26.491 GC heap before
+{Heap before GC invocations=32 (full 3):
+ PSYoungGen      total 46080K, used 30144K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 29696K, 100% used [0x00000007bc400000,0x00000007be100000,0x00000007be100000)
+  from space 16384K, 2% used [0x00000007bf000000,0x00000007bf070000,0x00000007c0000000)
+  to   space 15360K, 0% used [0x00000007be100000,0x00000007be100000,0x00000007bf000000)
+ ParOldGen       total 153088K, used 45484K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6b330,0x0000000709580000)
+ Metaspace       used 60513K, capacity 60967K, committed 61568K, reserved 1101824K
+  class space    used 8416K, capacity 8532K, committed 8576K, reserved 1048576K
+Event: 26.493 GC heap after
+Heap after GC invocations=32 (full 3):
+ PSYoungGen      total 45056K, used 512K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 29696K, 0% used [0x00000007bc400000,0x00000007bc400000,0x00000007be100000)
+  from space 15360K, 3% used [0x00000007be100000,0x00000007be180000,0x00000007bf000000)
+  to   space 14336K, 0% used [0x00000007bf200000,0x00000007bf200000,0x00000007c0000000)
+ ParOldGen       total 153088K, used 45484K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6b330,0x0000000709580000)
+ Metaspace       used 60513K, capacity 60967K, committed 61568K, reserved 1101824K
+  class space    used 8416K, capacity 8532K, committed 8576K, reserved 1048576K
+}
+Event: 29.205 GC heap before
+{Heap before GC invocations=33 (full 3):
+ PSYoungGen      total 45056K, used 30208K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 29696K, 100% used [0x00000007bc400000,0x00000007be100000,0x00000007be100000)
+  from space 15360K, 3% used [0x00000007be100000,0x00000007be180000,0x00000007bf000000)
+  to   space 14336K, 0% used [0x00000007bf200000,0x00000007bf200000,0x00000007c0000000)
+ ParOldGen       total 153088K, used 45484K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6b330,0x0000000709580000)
+ Metaspace       used 61027K, capacity 61527K, committed 62208K, reserved 1103872K
+  class space    used 8477K, capacity 8604K, committed 8704K, reserved 1048576K
+Event: 29.208 GC heap after
+Heap after GC invocations=33 (full 3):
+ PSYoungGen      total 48128K, used 2413K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 33792K, 0% used [0x00000007bc400000,0x00000007bc400000,0x00000007be500000)
+  from space 14336K, 16% used [0x00000007bf200000,0x00000007bf45b468,0x00000007c0000000)
+  to   space 13312K, 0% used [0x00000007be500000,0x00000007be500000,0x00000007bf200000)
+ ParOldGen       total 153088K, used 45492K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6d330,0x0000000709580000)
+ Metaspace       used 61027K, capacity 61527K, committed 62208K, reserved 1103872K
+  class space    used 8477K, capacity 8604K, committed 8704K, reserved 1048576K
+}
+Event: 38.704 GC heap before
+{Heap before GC invocations=34 (full 3):
+ PSYoungGen      total 48128K, used 36205K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 33792K, 100% used [0x00000007bc400000,0x00000007be500000,0x00000007be500000)
+  from space 14336K, 16% used [0x00000007bf200000,0x00000007bf45b468,0x00000007c0000000)
+  to   space 13312K, 0% used [0x00000007be500000,0x00000007be500000,0x00000007bf200000)
+ ParOldGen       total 153088K, used 45492K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6d330,0x0000000709580000)
+ Metaspace       used 61382K, capacity 61923K, committed 62464K, reserved 1103872K
+  class space    used 8524K, capacity 8670K, committed 8704K, reserved 1048576K
+Event: 38.707 GC heap after
+Heap after GC invocations=34 (full 3):
+ PSYoungGen      total 47104K, used 2784K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 33792K, 0% used [0x00000007bc400000,0x00000007bc400000,0x00000007be500000)
+  from space 13312K, 20% used [0x00000007be500000,0x00000007be7b8000,0x00000007bf200000)
+  to   space 12288K, 0% used [0x00000007bf400000,0x00000007bf400000,0x00000007c0000000)
+ ParOldGen       total 153088K, used 45500K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6f330,0x0000000709580000)
+ Metaspace       used 61382K, capacity 61923K, committed 62464K, reserved 1103872K
+  class space    used 8524K, capacity 8670K, committed 8704K, reserved 1048576K
+}
+Event: 65.140 GC heap before
+{Heap before GC invocations=35 (full 3):
+ PSYoungGen      total 47104K, used 36576K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 33792K, 100% used [0x00000007bc400000,0x00000007be500000,0x00000007be500000)
+  from space 13312K, 20% used [0x00000007be500000,0x00000007be7b8000,0x00000007bf200000)
+  to   space 12288K, 0% used [0x00000007bf400000,0x00000007bf400000,0x00000007c0000000)
+ ParOldGen       total 153088K, used 45500K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c6f330,0x0000000709580000)
+ Metaspace       used 61584K, capacity 62115K, committed 62720K, reserved 1103872K
+  class space    used 8526K, capacity 8670K, committed 8704K, reserved 1048576K
+Event: 65.143 GC heap after
+Heap after GC invocations=35 (full 3):
+ PSYoungGen      total 50176K, used 2646K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 37888K, 0% used [0x00000007bc400000,0x00000007bc400000,0x00000007be900000)
+  from space 12288K, 21% used [0x00000007bf400000,0x00000007bf695800,0x00000007c0000000)
+  to   space 11264K, 0% used [0x00000007be900000,0x00000007be900000,0x00000007bf400000)
+ ParOldGen       total 153088K, used 45508K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c71330,0x0000000709580000)
+ Metaspace       used 61584K, capacity 62115K, committed 62720K, reserved 1103872K
+  class space    used 8526K, capacity 8670K, committed 8704K, reserved 1048576K
+}
+Event: 67.165 GC heap before
+{Heap before GC invocations=36 (full 3):
+ PSYoungGen      total 50176K, used 40534K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 37888K, 100% used [0x00000007bc400000,0x00000007be900000,0x00000007be900000)
+  from space 12288K, 21% used [0x00000007bf400000,0x00000007bf695800,0x00000007c0000000)
+  to   space 11264K, 0% used [0x00000007be900000,0x00000007be900000,0x00000007bf400000)
+ ParOldGen       total 153088K, used 45508K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c71330,0x0000000709580000)
+ Metaspace       used 61651K, capacity 62179K, committed 62720K, reserved 1103872K
+  class space    used 8527K, capacity 8670K, committed 8704K, reserved 1048576K
+Event: 67.168 GC heap after
+Heap after GC invocations=36 (full 3):
+ PSYoungGen      total 49152K, used 2761K [0x00000007bc400000, 0x00000007c0000000, 0x00000007c0000000)
+  eden space 37888K, 0% used [0x00000007bc400000,0x00000007bc400000,0x00000007be900000)
+  from space 11264K, 24% used [0x00000007be900000,0x00000007bebb2698,0x00000007bf400000)
+  to   space 10752K, 0% used [0x00000007bf580000,0x00000007bf580000,0x00000007c0000000)
+ ParOldGen       total 153088K, used 45516K [0x0000000700000000, 0x0000000709580000, 0x00000007bc400000)
+  object space 153088K, 29% used [0x0000000700000000,0x0000000702c73330,0x0000000709580000)
+ Metaspace       used 61651K, capacity 62179K, committed 62720K, reserved 1103872K
+  class space    used 8527K, capacity 8670K, committed 8704K, reserved 1048576K
+}
+
+Deoptimization events (10 events):
+Event: 33.664 Thread 0x0000028c4581a000 Uncommon trap: reason=array_check action=maybe_recompile pc=0x0000028c2bba40fc method=javax.swing.ArrayTable.getKeys([Ljava/lang/Object;)[Ljava/lang/Object; @ 117
+Event: 33.665 Thread 0x0000028c4581a000 Uncommon trap: reason=array_check action=maybe_recompile pc=0x0000028c2bba40fc method=javax.swing.ArrayTable.getKeys([Ljava/lang/Object;)[Ljava/lang/Object; @ 117
+Event: 36.754 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2aa962cc method=java.util.concurrent.locks.ReentrantLock$Sync.nonfairTryAcquire(I)Z @ 19
+Event: 36.792 Thread 0x0000028c484b2800 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2c38fecc method=java.awt.image.ReplicateScaleFilter.setPixels(IIIILjava/awt/image/ColorModel;[BII)V @ 4
+Event: 39.533 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2bf7b05c method=java.util.HashMap$HashIterator.<init>(Ljava/util/HashMap;)V @ 45
+Event: 63.807 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2b835e7c method=sun.awt.GlobalCursorManager._updateCursor(Z)V @ 37
+Event: 64.592 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2c64bc98 method=java.awt.Component.areInputMethodsEnabled()Z @ 10
+Event: 64.769 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2bc8b1cc method=javax.swing.text.Utilities.getTabbedTextOffset(Ljavax/swing/text/View;Ljavax/swing/text/Segment;Ljava/awt/FontMetrics;IILjavax/swing/text/TabExpander;IZ[I)I @ 297
+Event: 65.746 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2b6fbbf0 method=java.awt.Container.getMouseEventTargetImpl(IIZLjava/awt/Container$EventTargetFilter;ZZ)Ljava/awt/Component; @ 218
+Event: 66.510 Thread 0x0000028c4581a000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000028c2c45e428 method=com.jidesoft.grid.CellSpanTable.getCellSpanAt(II)Lcom/jidesoft/grid/CellSpan; @ 20
+
+Internal exceptions (10 events):
+Event: 29.398 Thread 0x0000028c4581a000 Exception <a 'java/io/FileNotFoundException'> (0x00000007bc4b49b8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jni.cpp, line 709]
+Event: 29.513 Thread 0x0000028c4581a000 Exception <a 'java/io/FileNotFoundException'> (0x00000007bc636f90) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jni.cpp, line 709]
+Event: 29.602 Thread 0x0000028c4581a000 Implicit null exception at 0x0000028c2c4de574 to 0x0000028c2c4e09ad
+Event: 33.744 Thread 0x0000028c4581a000 Exception <a 'java/io/FileNotFoundException'> (0x00000007bcf3b120) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jni.cpp, line 709]
+Event: 36.791 Thread 0x0000028c484b2800 Exception <a 'java/lang/InterruptedException': sleep interrupted> (0x00000007bd1e8368) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jvm.cpp, line 3180]
+Event: 36.792 Thread 0x0000028c484b2800 Implicit null exception at 0x0000028c2c38f6ca to 0x0000028c2c38fead
+Event: 36.792 Thread 0x0000028c484b2800 Exception <a 'java/lang/InterruptedException': sleep interrupted> (0x00000007bd1f5928) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jvm.cpp, line 3180]
+Event: 38.586 Thread 0x0000028c484b3800 Exception <a 'java/lang/InterruptedException': sleep interrupted> (0x00000007bd43b8b8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jvm.cpp, line 3180]
+Event: 38.589 Thread 0x0000028c484b3800 Exception <a 'java/lang/InterruptedException': sleep interrupted> (0x00000007bd449038) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u112\7884\hotspot\src\share\vm\prims\jvm.cpp, line 3180]
+Event: 63.807 Thread 0x0000028c4581a000 Implicit null exception at 0x0000028c2b833205 to 0x0000028c2b835e69
+
+Events (10 events):
+Event: 65.746 Thread 0x0000028c4581a000 DEOPT UNPACKING pc=0x0000028c2a625832 sp=0x00000098868fd2e8 mode 2
+Event: 66.267 Thread 0x0000028c484ba000 Thread added: 0x0000028c484ba000
+Event: 66.270 Executing VM operation: RevokeBias
+Event: 66.270 Executing VM operation: RevokeBias done
+Event: 66.270 Thread 0x0000028c484ba000 Thread exited: 0x0000028c484ba000
+Event: 66.510 Thread 0x0000028c4581a000 Uncommon trap: trap_request=0xffffff65 fr.pc=0x0000028c2c45e428
+Event: 66.510 Thread 0x0000028c4581a000 DEOPT PACKING pc=0x0000028c2c45e428 sp=0x00000098868fae30
+Event: 66.510 Thread 0x0000028c4581a000 DEOPT UNPACKING pc=0x0000028c2a625832 sp=0x00000098868fae50 mode 2
+Event: 67.165 Executing VM operation: ParallelGCFailedAllocation
+Event: 67.168 Executing VM operation: ParallelGCFailedAllocation done
+
+
+Dynamic libraries:
+0x00007ff634090000 - 0x00007ff6340c0000 	C:\Xilinx\Vivado\2018.2\bin\unwrapped\win64.o\vivado.exe
+0x00007ffb73b40000 - 0x00007ffb73da8000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffb71b30000 - 0x00007ffb71bf9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffb70f30000 - 0x00007ffb7131d000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffb71320000 - 0x00007ffb7146b000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffb5a850000 - 0x00007ffb5a8dd000 	C:\WINDOWS\SYSTEM32\MSVCP140.dll
+0x00007ffb5c600000 - 0x00007ffb5c61e000 	C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll
+0x00007ffb5a6c0000 - 0x00007ffb5a6cc000 	C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll
+0x00007ffb5f770000 - 0x00007ffb5f784000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_signals.dll
+0x00007ffb5db60000 - 0x00007ffb5db74000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_commonmain.dll
+0x00007ffb54c90000 - 0x00007ffb54cb6000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_filesystem.dll
+0x00007ffb727f0000 - 0x00007ffb728a4000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffb73710000 - 0x00007ffb737b9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffb737c0000 - 0x00007ffb73866000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffb71a10000 - 0x00007ffb71b28000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffb6b6f0000 - 0x00007ffb6b6fa000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_commonversion.dll
+0x00007ffaefeb0000 - 0x00007ffaeffd1000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_commonxillic.dll
+0x00007ffb71c10000 - 0x00007ffb71ddc000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffb715f0000 - 0x00007ffb71617000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffb72560000 - 0x00007ffb7258b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffb70d30000 - 0x00007ffb70e67000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffb71830000 - 0x00007ffb718d3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffb6b5c0000 - 0x00007ffb6b5cb000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_system.dll
+0x000000006fac0000 - 0x000000006fbeb000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\tcl85t.dll
+0x00007ffb72770000 - 0x00007ffb727e4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffae8520000 - 0x00007ffae87d5000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libXil_lmgr11.dll
+0x00007ffb72fc0000 - 0x00007ffb730b8000 	C:\WINDOWS\System32\COMDLG32.dll
+0x00007ffb729b0000 - 0x00007ffb72d36000 	C:\WINDOWS\System32\combase.dll
+0x00007ffb728b0000 - 0x00007ffb729a5000 	C:\WINDOWS\System32\shcore.dll
+0x00007ffb731c0000 - 0x00007ffb7322a000 	C:\WINDOWS\System32\SHLWAPI.dll
+0x00007ffb71de0000 - 0x00007ffb7252a000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ffb71620000 - 0x00007ffb71794000 	C:\WINDOWS\System32\wintypes.dll
+0x00007ffb730c0000 - 0x00007ffb731a0000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffb72e10000 - 0x00007ffb72fae000 	C:\WINDOWS\System32\ole32.dll
+0x00007ffb717a0000 - 0x00007ffb71824000 	C:\WINDOWS\System32\WINTRUST.dll
+0x00007ffb71470000 - 0x00007ffb715e7000 	C:\WINDOWS\System32\CRYPT32.dll
+0x00007ffae7460000 - 0x00007ffae7574000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_regex.dll
+0x00007ffb57410000 - 0x00007ffb5742a000 	C:\WINDOWS\SYSTEM32\NETAPI32.dll
+0x00007ffb4e3b0000 - 0x00007ffb4e464000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.26100.4484_none_87ef4f277a2c8b1a\COMCTL32.dll
+0x00007ffb56b00000 - 0x00007ffb56b0a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffb69980000 - 0x00007ffb699a5000 	C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL
+0x00007ffaddfc0000 - 0x00007ffadedd9000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_common.dll
+0x00007ffb4ff00000 - 0x00007ffb4ff21000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_thread.dll
+0x00007ffb51da0000 - 0x00007ffb51db4000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_date_time.dll
+0x00007ffb48a20000 - 0x00007ffb48a9f000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_program_options.dll
+0x00007ffae36f0000 - 0x00007ffae3a5e000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libCOIN-all.dll
+0x00007ffb62090000 - 0x00007ffb6209f000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_xilinx.dll
+0x00007ffb40dc0000 - 0x00007ffb40e42000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libhdlpsolve.dll
+0x00007ffb3d980000 - 0x00007ffb3da25000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libhdxml.dll
+0x00007ffb4f6f0000 - 0x00007ffb4f71e000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libisl_sysinfo.dll
+0x00007ffb48a00000 - 0x00007ffb48a1a000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\pthreadVC2.dll
+0x000000006f220000 - 0x000000006faba000 	C:\Xilinx\Vivado\2018.2\tps\win64\jre\bin\server\jvm.dll
+0x00007ffb71c00000 - 0x00007ffb71c08000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffb40d50000 - 0x00007ffb40db5000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\liblmx6.0.dll
+0x00007ffb45a10000 - 0x00007ffb45a2c000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdiconfig.dll
+0x00007ffb3e880000 - 0x00007ffb3e8a1000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdizlib.dll
+0x00007ffb5bf70000 - 0x00007ffb5c1f9000 	C:\WINDOWS\SYSTEM32\WININET.dll
+0x00007ffb699e0000 - 0x00007ffb69afe000 	C:\WINDOWS\SYSTEM32\WINHTTP.dll
+0x00007ffb588c0000 - 0x00007ffb58aa4000 	C:\WINDOWS\SYSTEM32\urlmon.dll
+0x00007ffae3590000 - 0x00007ffae36e1000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_curl.dll
+0x00007ffb3d950000 - 0x00007ffb3d980000 	C:\WINDOWS\SYSTEM32\VCOMP140.DLL
+0x00007ffb5f970000 - 0x00007ffb5f97d000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_chrono.dll
+0x00007ffb60500000 - 0x00007ffb60535000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffb68640000 - 0x00007ffb6864b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x000000006f140000 - 0x000000006f212000 	C:\WINDOWS\SYSTEM32\MSVCR100.dll
+0x00007ffb582f0000 - 0x00007ffb585bb000 	C:\WINDOWS\SYSTEM32\iertutil.dll
+0x00007ffb6e920000 - 0x00007ffb6f17b000 	C:\WINDOWS\SYSTEM32\windows.storage.dll
+0x00007ffb57760000 - 0x00007ffb57789000 	C:\WINDOWS\SYSTEM32\srvcli.dll
+0x00007ffb6f430000 - 0x00007ffb6f43d000 	C:\WINDOWS\SYSTEM32\netutils.dll
+0x00007ffadd120000 - 0x00007ffaddfb1000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\gurobi65.dll
+0x0000000012000000 - 0x0000000012272000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\xerces-c_3_1.dll
+0x00007ffadc860000 - 0x00007ffadd113c00 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libisl_iostreams.dll
+0x00007ffb459f0000 - 0x00007ffb45a0b000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_iostreams.dll
+0x00007ffafa460000 - 0x00007ffafa485000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libisl_iosutils.dll
+0x00007ffb73230000 - 0x00007ffb7325f000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffb702e0000 - 0x00007ffb702f3000 	C:\WINDOWS\SYSTEM32\MSASN1.dll
+0x00007ffb6fa40000 - 0x00007ffb6fa5b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffadc3d0000 - 0x00007ffadc85c000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_commontasks.dll
+0x00007ffadc150000 - 0x00007ffadc3c7000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_sio.dll
+0x00007ffb6f470000 - 0x00007ffb6f4a3000 	C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+0x00007ffa7f840000 - 0x00007ffa81a3f000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_tcltasks.dll
+0x00007ffaefe40000 - 0x00007ffaefeaa000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_boarddep.dll
+0x00007ffadbd70000 - 0x00007ffadc145000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_bitstream.dll
+0x00007ffae3410000 - 0x00007ffae358e000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_board.dll
+0x00007ffadbb20000 - 0x00007ffadbd67000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_chipscope.dll
+0x00007ffae0190000 - 0x00007ffae02b8000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_containers.dll
+0x00007ffa7dfe0000 - 0x00007ffa7f839000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_constraints.dll
+0x00007ffa7a270000 - 0x00007ffa7dfd2000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_designutils.dll
+0x00007ffaab510000 - 0x00007ffaab828000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_dlyest.dll
+0x00007ffaaa8f0000 - 0x00007ffaaae31000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_drc.dll
+0x00007ffa6ee10000 - 0x00007ffa70b21000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_coregen.dll
+0x00007ffae83b0000 - 0x00007ffae8472000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_dsp.dll
+0x00007ffa79b90000 - 0x00007ffa7a269000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_coregenipxact.dll
+0x00007ffaaa610000 - 0x00007ffaaa8e1000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_guitools.dll
+0x00007ffa79550000 - 0x00007ffa79b81000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_filemgmt.dll
+0x00007ffaefde0000 - 0x00007ffaefe38000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_hdf.dll
+0x00007ffa60610000 - 0x00007ffa6ee08000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_device.dll
+0x00007ffa5f3d0000 - 0x00007ffa60604000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_implflow.dll
+0x00007ffa78ef0000 - 0x00007ffa79541000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_memdata.dll
+0x00007ffa5bbc0000 - 0x00007ffa5f3ca000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_mig.dll
+0x00007ffaa6390000 - 0x00007ffaa6832000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_netlist.dll
+0x00007ffae84d0000 - 0x00007ffae8519000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_pfi.dll
+0x00007ffa78c60000 - 0x00007ffa78eea000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_platform.dll
+0x00007ffa725e0000 - 0x00007ffa72ccc000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_power.dll
+0x00007ffa76ee0000 - 0x00007ffa7741d000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_project.dll
+0x00007ffa59820000 - 0x00007ffa5bbbe000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_place.dll
+0x00007ffa71fa0000 - 0x00007ffa725de000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_rsb.dll
+0x00007ffa59130000 - 0x00007ffa59811000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_psta.dll
+0x00007ffadba40000 - 0x00007ffadbb17000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_runsbase.dll
+0x00007ffaaa3e0000 - 0x00007ffaaa606000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_simdata.dll
+0x00007ffa71940000 - 0x00007ffa71d03000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_runs.dll
+0x00007ffadb970000 - 0x00007ffadba3b000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_xhub.dll
+0x00007ffae7c30000 - 0x00007ffae7c7c000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libboost_serialization.dll
+0x00007ffa58410000 - 0x00007ffa5912d000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_timing.dll
+0x00007ffae45f0000 - 0x00007ffae469f000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_hip_devdesign.dll
+0x00007ffae33a0000 - 0x00007ffae3406000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_ipconfig_readwrite.dll
+0x00007ffae7990000 - 0x00007ffae79c8000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_noc_frameworks.dll
+0x00007ffac6c20000 - 0x00007ffac6ca8000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_hip_config.dll
+0x00007ffac0020000 - 0x00007ffac00be000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libise.dll
+0x00007ffa70cf0000 - 0x00007ffa7123e000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_xdm.dll
+0x00007ffae7410000 - 0x00007ffae7459000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_wavedata_SimpleApi.dll
+0x00007ffa57e60000 - 0x00007ffa58401000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_wavedata.dll
+0x00007ffa57360000 - 0x00007ffa57e53000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\libverific.dll
+0x00007ffa92fc0000 - 0x00007ffa93203000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_hsm.dll
+0x00007ffa56460000 - 0x00007ffa57351000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_route.dll
+0x00007ffa54670000 - 0x00007ffa56452000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_synth.dll
+0x00007ffb3d930000 - 0x00007ffb3d94a000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_hmetis.dll
+0x00007ffad8c10000 - 0x00007ffad8c62000 	C:\Xilinx\Vivado\2018.2\lib\win64.o\librdi_projectbase.dll
+
+VM Arguments:
+jvm_args: -Dsun.java2d.pmoffscreen=false -Dsun.java2d.xrender=false -Dsun.java2d.d3d=false -Dsun.awt.nopixfmt=true -Xverify:none -Dswing.aatext=true -XX:-UsePerfData -Djdk.map.althashing.threshold=512 -XX:StringTableSize=4072 -XX:NewSize=60m -XX:MaxNewSize=60m -Xms128m -Xmx3072m -Xss5m 
+java_command: <unknown>
+java_class_path (initial): C:/Xilinx/Vivado/2018.2\lib\classes\alloy.jar;C:/Xilinx/Vivado/2018.2\lib\classes\autopilot.scelaborator.jar;C:/Xilinx/Vivado/2018.2\lib\classes\autopilot.sourceprocessor.jar;C:/Xilinx/Vivado/2018.2\lib\classes\autopilot.tbprocessor.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-anim.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-awt-util.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-bridge.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-codec.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-css.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-dom.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-ext.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-gui-util.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-gvt.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-parser.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-script.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-svg-dom.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-swing.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-transcoder.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-util.jar;C:/Xilinx/Vivado/2018.2\lib\classes\batik-xml.jar;C:/Xilinx/Vivado/2018.2\lib\classes\com.ibm.icu_4.4.2.v20110208.jar;C:/Xilinx/Vivado/2018.2\lib\classes\commons-collections4-4.1.jar;C:/Xilinx/Vivado/2018.2\lib\classes\commons-math-2.2.jar;C:/Xilinx/Vivado/2018.2\lib\classes\dom4j-1.6.1.jar;C:/Xilinx/Vivado/2018.2\lib\classes\guava-18.0.jar;C:/Xilinx/Vivado/2018.2\lib\classes\help.jar;C:/Xilinx/Vivado/2018.2\lib\classes\hsqldb.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jargs.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jh.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-action.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-charts.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-common.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-components.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-dashboard.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-data.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-dialogs.jar;C:/Xilinx/Vivado/2018.2\lib\classes\jide-diff.jar;C:/X
+Launcher Type: generic
+
+Environment Variables:
+JAVA_HOME=C:\jdk-23_windows-x64_bin\jdk-23.0.1
+PATH=C:/Xilinx/Vivado/2018.2/bin;C:/Xilinx/Vivado/2018.2/lib/win64.o;C:/Xilinx/Vivado/2018.2/tps/win64/jre/bin/server;C:/Xilinx/Vivado/2018.2/tps/win64/jre/bin;C:/Xilinx/SDK/2018.2/bin;C:/Xilinx/Vivado/2018.2/ids_lite/ISE/bin/nt64;C:/Xilinx/Vivado/2018.2/ids_lite/ISE/lib/nt64;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\WinAVR-20100110\bin;C:\WinAVR-20100110\utils\bin;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Git\cmd;c:\iverilog\bin;C:\Program Files\dotnet\;C:\jdk-23_windows-x64_bin\jdk-23.0.1\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\devtools\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Users\mohamed mogahed\AppData\Local\ActiveState\StateTool\release\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\mohamed mogahed\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\mohamed mogahed\AppData\Local\Programs\Python\Python311\;C:\Users\mohamed mogahed\AppData\Local\activestate\cache\bin;C:\Users\mohamed mogahed\AppData\Local\ActiveState\StateTool\release;C:\Users\mohamed mogahed\AppData\Local\Microsoft\WindowsApps;C:\msys64;D:\programs\PyCharm 2022.3.3\bin;;D:\programs\PyCharm Community Edition 2023.1\bin;C:\intelFPGA\18.1\modelsim_ase\win32aloem;C:\questasim64_10.6c\win64;C:\Users\mohamed mogahed\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1\bin;C:\Users\mohamed mogahed\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:/Xilinx/Vivado/2018.2\tps\mingw\6.2.0\win64.o\nt\bin;C:/Xilinx/Vivado/2018.2\tps\mingw\6.2.0\win64.o\nt\libexec\gcc\x86_64-w64-mingw32\6.2.0
+USERNAME=mohamed mogahed
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 165 Stepping 2, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 26100 (10.0.26100.4484)
+
+CPU:total 12 (6 cores per cpu, 2 threads per core) family 6 model 165 stepping 2, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 16641840k(6136008k free), swap 16641840k(60936k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.112-b15) for windows-amd64 JRE (1.8.0_112-b15), built on Sep 22 2016 21:31:56 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Tue Jul 08 00:58:43 2025
+elapsed time: 68 seconds (0d 0h 1m 8s)
+

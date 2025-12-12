@@ -1,0 +1,645 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Jul  8 03:38:32 2025
+# Process ID: 16244
+# Current directory: D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_TX_synthis/FC_TX_synthis.runs/synth_2
+# Command line: vivado.exe -log TOP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source TOP.tcl
+# Log file: D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_TX_synthis/FC_TX_synthis.runs/synth_2/TOP.vds
+# Journal file: D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_TX_synthis/FC_TX_synthis.runs/synth_2\vivado.jou
+#-----------------------------------------------------------
+source TOP.tcl -notrace
+Command: synth_design -top TOP -part xc7vx485tffg1930-3
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 7520 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 440.562 ; gain = 73.781
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'TOP' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/TOP.sv:1]
+	Parameter INFO_SIGNALS bound to: 10 - type: integer 
+	Parameter BYTES bound to: 8 - type: integer 
+	Parameter FIFO_DEPTH bound to: 64 - type: integer 
+	Parameter DW bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 256 - type: integer 
+	Parameter BUFFER_TYPE bound to: 3'b000 
+	Parameter CREDIT bound to: 128 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+	Parameter DATA_OUT bound to: 128 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'fifo_tlp_buffer' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/buffer.sv:1]
+	Parameter DEPTH bound to: 16 - type: integer 
+	Parameter INFO_SIGNALS bound to: 10 - type: integer 
+	Parameter BYTES bound to: 8 - type: integer 
+	Parameter FIFO_DEPTH bound to: 64 - type: integer 
+	Parameter DW bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 256 - type: integer 
+	Parameter DATA_OUT bound to: 128 - type: integer 
+WARNING: [Synth 8-5788] Register fifo_mem_reg in module fifo_tlp_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register temp_reg in module fifo_tlp_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/buffer.sv:75]
+WARNING: [Synth 8-5788] Register type_of_packet_reg in module fifo_tlp_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/buffer.sv:78]
+WARNING: [Synth 8-5788] Register type_of_packet_out_reg in module fifo_tlp_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/buffer.sv:96]
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_mem_reg" dissolved into registers
+INFO: [Synth 8-6155] done synthesizing module 'fifo_tlp_buffer' (1#1) [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/buffer.sv:1]
+WARNING: [Synth 8-350] instance 'fifo_dut' of module 'fifo_tlp_buffer' requires 16 connections, but only 13 given [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/TOP.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'credit_limit_controller' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:1]
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:106]
+INFO: [Synth 8-6155] done synthesizing module 'credit_limit_controller' (2#1) [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fc_gating_logic_decoders' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic_decoders.sv:1]
+	Parameter REQUESTS_HEADER_CREDITS bound to: 1 - type: integer 
+	Parameter REQUESTS_COMPLETIONS_CREDITS bound to: 1 - type: integer 
+	Parameter DATA_CREDITS bound to: 1 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic_decoders.sv:47]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic_decoders.sv:118]
+INFO: [Synth 8-6155] done synthesizing module 'fc_gating_logic_decoders' (3#1) [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic_decoders.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fc_gating_logic' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:1]
+	Parameter FIELD_SIZE_DATA bound to: 12 - type: integer 
+	Parameter FIELD_SIZE_HDR bound to: 8 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:80]
+WARNING: [Synth 8-6014] Unused sequential element ph_send_ptlp_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:31]
+WARNING: [Synth 8-6014] Unused sequential element pd_send_ptlp_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:32]
+WARNING: [Synth 8-6014] Unused sequential element nph_send_ptlp_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:33]
+WARNING: [Synth 8-6014] Unused sequential element npd_send_ptlp_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:34]
+WARNING: [Synth 8-6014] Unused sequential element ch_send_ptlp_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:35]
+WARNING: [Synth 8-6014] Unused sequential element cd_send_ptlp_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:36]
+INFO: [Synth 8-6155] done synthesizing module 'fc_gating_logic' (4#1) [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'TOP' (5#1) [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/TOP.sv:1]
+WARNING: [Synth 8-3331] design fifo_tlp_buffer has unconnected port init_flag
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 505.109 ; gain = 138.328
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+WARNING: [Synth 8-3295] tying undriven pin fifo_dut:full to constant 0 [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/TOP.sv:55]
+WARNING: [Synth 8-3295] tying undriven pin fifo_dut:busy to constant 0 [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/TOP.sv:55]
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 505.109 ; gain = 138.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 505.109 ; gain = 138.328
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7vx485tffg1930-3
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/basys_master.xdc]
+WARNING: [Vivado 12-507] No nets matched 'clk_IBUF'. [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/basys_master.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/basys_master.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/basys_master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/basys_master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/TOP_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/TOP_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1094.270 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 1094.270 ; gain = 727.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx485tffg1930-3
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 1094.270 ; gain = 727.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 1094.270 ; gain = 727.488
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/buffer.sv:131]
+INFO: [Synth 8-802] inferred FSM for state register 'read_phase_reg' in module 'fifo_tlp_buffer'
+INFO: [Synth 8-802] inferred FSM for state register 'output_phase_reg' in module 'fifo_tlp_buffer'
+INFO: [Synth 8-5544] ROM "fifo_data_out" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "read_phase" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "read_phase" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "type_of_packet_out" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "read_ptr" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "output_phase" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'cs_reg' in module 'credit_limit_controller'
+INFO: [Synth 8-5544] ROM "exit_fc_init1" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5545] ROM "ph_credit_limit_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "exit_fc_init1" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "counter" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'cs_reg' in module 'fc_gating_logic_decoders'
+INFO: [Synth 8-5546] ROM "ph_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "nph_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ch_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "pd_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "npd_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "cd_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ph_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "pd_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "nph_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "npd_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ch_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "cd_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ph_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "pd_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "nph_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "npd_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ch_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "cd_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'cs_reg' in module 'fc_gating_logic'
+INFO: [Synth 8-5546] ROM "send_ptlp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5545] ROM "send_ptlp" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ns" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE0 |                                0 |                               00
+                  iSTATE |                                1 |                               01
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'output_phase_reg' using encoding 'sequential' in module 'fifo_tlp_buffer'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE1 |                              010 |                               01
+                 iSTATE0 |                              100 |                               10
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'read_phase_reg' using encoding 'one-hot' in module 'fifo_tlp_buffer'
+WARNING: [Synth 8-327] inferring latch for variable 'ph_credit_limit_out_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:108]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 DL_DOWN |                               00 | 00000000000000000000000000000000
+          INITIALIZATION |                               01 | 00000000000000000000000000000001
+            RUNNING_TIME |                               10 | 00000000000000000000000000000010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cs_reg' using encoding 'sequential' in module 'credit_limit_controller'
+WARNING: [Synth 8-327] inferring latch for variable 'nph_credit_limit_out_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:108]
+WARNING: [Synth 8-327] inferring latch for variable 'ch_credit_limit_out_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:109]
+WARNING: [Synth 8-327] inferring latch for variable 'pd_credit_limit_out_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:108]
+WARNING: [Synth 8-327] inferring latch for variable 'npd_credit_limit_out_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:108]
+WARNING: [Synth 8-327] inferring latch for variable 'cd_credit_limit_out_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:109]
+WARNING: [Synth 8-327] inferring latch for variable 'exit_fc_init1_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/credits_limit_controller.sv:110]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 DL_DOWN |                               00 | 00000000000000000000000000000000
+          INITIALIZATION |                               01 | 00000000000000000000000000000001
+            RUNNING_TIME |                               10 | 00000000000000000000000000000010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cs_reg' using encoding 'sequential' in module 'fc_gating_logic_decoders'
+WARNING: [Synth 8-327] inferring latch for variable 'send_ptlp_reg' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:82]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 DL_DOWN |                               00 | 00000000000000000000000000000000
+          INITIALIZATION |                               01 | 00000000000000000000000000000001
+            RUNNING_TIME |                               10 | 00000000000000000000000000000010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cs_reg' using encoding 'sequential' in module 'fc_gating_logic'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:26 ; elapsed = 00:00:30 . Memory (MB): peak = 1094.270 ; gain = 727.488
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 3     
+	   4 Input     12 Bit       Adders := 3     
+	   2 Input      8 Bit       Adders := 3     
+	   4 Input      8 Bit       Adders := 3     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      2 Bit       Adders := 1     
++---Registers : 
+	              256 Bit    Registers := 65    
+	              128 Bit    Registers := 1     
+	               12 Bit    Registers := 9     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 11    
+	                6 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 15    
+	   3 Input     12 Bit        Muxes := 3     
+	   7 Input     12 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 15    
+	   3 Input      8 Bit        Muxes := 4     
+	   7 Input      8 Bit        Muxes := 1     
+	   3 Input      3 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 4     
+	   2 Input      2 Bit        Muxes := 15    
+	   7 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 121   
+	   3 Input      1 Bit        Muxes := 5     
+	   7 Input      1 Bit        Muxes := 20    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module fifo_tlp_buffer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      6 Bit       Adders := 1     
++---Registers : 
+	              256 Bit    Registers := 65    
+	              128 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                6 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 2     
+	   3 Input      3 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 79    
+	   3 Input      1 Bit        Muxes := 2     
+Module credit_limit_controller 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      2 Bit       Adders := 1     
++---Registers : 
+	               12 Bit    Registers := 3     
+	                8 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 3     
+	   3 Input     12 Bit        Muxes := 3     
+	   2 Input      8 Bit        Muxes := 3     
+	   3 Input      8 Bit        Muxes := 3     
+	   2 Input      2 Bit        Muxes := 7     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 4     
+	   3 Input      1 Bit        Muxes := 3     
+Module fc_gating_logic_decoders 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 3     
+	   2 Input      8 Bit       Adders := 3     
++---Registers : 
+	               12 Bit    Registers := 6     
+	                8 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 12    
+	   7 Input     12 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 12    
+	   7 Input      8 Bit        Muxes := 1     
+	   3 Input      8 Bit        Muxes := 1     
+	   7 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 4     
+	   7 Input      1 Bit        Muxes := 18    
+	   2 Input      1 Bit        Muxes := 36    
+Module fc_gating_logic 
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input     12 Bit       Adders := 3     
+	   4 Input      8 Bit       Adders := 3     
++---Muxes : 
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 4     
+	   7 Input      1 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2800 (col length:140)
+BRAMs: 2060 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/cd_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/npd_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/pd_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/ch_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/nph_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/ph_ptlp_required_credits" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/cd_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/ch_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/npd_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/nph_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/pd_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/ph_credit_consumed" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/cd_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/ch_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/npd_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/nph_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/pd_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_decoders_dut/ph_credit_consumed_reg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "fc_gating_logic_dut/send_ptlp" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3331] design fifo_tlp_buffer has unconnected port init_flag
+WARNING: [Synth 8-3332] Sequential element (temp_reg[255]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[254]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[253]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[252]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[251]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[250]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[249]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[248]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[247]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[246]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[245]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[244]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[243]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[242]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[241]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[240]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[239]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[238]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[237]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[236]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[235]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[234]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[233]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[232]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[231]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[230]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[229]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[228]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[227]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[226]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[225]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[224]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[223]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[222]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[221]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[220]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[219]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[218]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[217]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[216]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[215]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[214]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[213]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[212]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[211]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[210]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[209]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[208]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[207]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[206]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[205]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[204]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[203]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[202]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[201]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[200]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[199]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[198]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[197]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[196]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[195]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[194]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[193]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[192]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[191]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[190]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[189]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[188]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[187]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[186]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[185]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[184]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[183]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[182]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[181]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[180]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[179]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[178]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[177]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[176]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[175]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[174]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[173]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[172]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[171]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[170]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[169]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[168]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[167]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[166]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[165]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[164]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[163]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[162]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[161]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[160]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[159]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[158]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[157]) is unused and will be removed from module fifo_tlp_buffer.
+WARNING: [Synth 8-3332] Sequential element (temp_reg[156]) is unused and will be removed from module fifo_tlp_buffer.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'fc_gating_logic_dut/send_ptlp_reg__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:30]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:30]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic.sv:30]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:36 . Memory (MB): peak = 1094.270 ; gain = 727.488
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:40 ; elapsed = 00:00:45 . Memory (MB): peak = 1094.270 ; gain = 727.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:45 ; elapsed = 00:00:51 . Memory (MB): peak = 1136.637 ; gain = 769.855
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:53 ; elapsed = 00:00:59 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:53 ; elapsed = 00:00:59 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:55 ; elapsed = 00:01:00 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:55 ; elapsed = 00:01:00 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:55 ; elapsed = 00:01:01 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:55 ; elapsed = 00:01:01 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     4|
+|3     |LUT1   |     5|
+|4     |LUT2   |    17|
+|5     |LUT3   |     1|
+|6     |LUT4   |     6|
+|7     |LUT5   |     2|
+|8     |LUT6   |  4431|
+|9     |MUXF7  |  2174|
+|10    |MUXF8  |  1016|
+|11    |FDCE   |   220|
+|12    |FDPE   |     1|
+|13    |FDRE   | 16388|
+|14    |IBUF   |   263|
+|15    |OBUF   |   142|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------------------------+-------------------------+------+
+|      |Instance                       |Module                   |Cells |
++------+-------------------------------+-------------------------+------+
+|1     |top                            |                         | 24671|
+|2     |  credit_limit_controller_dut  |credit_limit_controller  |     4|
+|3     |  fc_gating_logic_decoders_dut |fc_gating_logic_decoders |     4|
+|4     |  fc_gating_logic_dut          |fc_gating_logic          |     4|
+|5     |  fifo_dut                     |fifo_tlp_buffer          | 24253|
++------+-------------------------------+-------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:55 ; elapsed = 00:01:01 . Memory (MB): peak = 1181.285 ; gain = 814.504
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 3 critical warnings and 533 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:32 ; elapsed = 00:00:37 . Memory (MB): peak = 1181.285 ; gain = 225.344
+Synthesis Optimization Complete : Time (s): cpu = 00:00:55 ; elapsed = 00:01:01 . Memory (MB): peak = 1181.285 ; gain = 814.504
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 3457 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'TOP' is not ideal for floorplanning, since the cellview 'fifo_tlp_buffer' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+96 Infos, 126 Warnings, 4 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:11 ; elapsed = 00:01:18 . Memory (MB): peak = 1181.285 ; gain = 875.477
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_TX_synthis/FC_TX_synthis.runs/synth_2/TOP.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file TOP_utilization_synth.rpt -pb TOP_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.609 . Memory (MB): peak = 1181.285 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Jul  8 03:39:58 2025...

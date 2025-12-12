@@ -1,0 +1,139 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/eng/GP2025/RTL/FC/TX_main
+T_opt
+!s110 1746444961
+VWog=B;ZbnE9URK:J:^7e<2
+04 18 4 work TX_elements_VC0_tb fast 0
+=1-38f3ab9a8c30-6818a2a1-174-383c
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vFC_gating_logic
+Z3 !s110 1746444959
+!i10b 1
+!s100 `PIHbSMDiJ92l17ibCMF>2
+I3F4ZXW_Jb0o5Ja:>TCU`R0
+R1
+w1746444946
+8FC_gating_logic.v
+FFC_gating_logic.v
+!i122 34
+L0 1 100
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1746444959.000000
+Z7 !s107 TX_main.sv|TX_main.v|FC_gating_logic.v|transaction_pending_buffer.v|
+Z8 !s90 -reportprogress|300|transaction_pending_buffer.v|FC_gating_logic.v|TX_main.v|TX_main.sv|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@f@c_gating_logic
+vtransaction_pending_buffer
+R3
+!i10b 1
+!s100 NMol?ze`<<6D^b81Ue;im0
+IHKOPDld>nWaVezA1hjQ7z1
+R1
+w1746444955
+8transaction_pending_buffer.v
+Ftransaction_pending_buffer.v
+!i122 34
+L0 1 212
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R2
+vTX_elements_VC0
+R3
+!i10b 1
+!s100 ]QiAodD1dSBUcbI]C?5nc0
+IW1`AidkL^>n5o:MWjlX4P3
+R1
+w1746369699
+8TX_main.v
+FTX_main.v
+!i122 34
+L0 1 66
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R2
+n@t@x_elements_@v@c0
+vTX_elements_VC0_tb
+DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R3
+!i10b 1
+!s100 g8QA2i<^AUj^C2V20dC1P0
+I5GfOP2Kj0Z55F7B:VzKL_3
+S1
+R1
+w1746370401
+8TX_main.sv
+FTX_main.sv
+!i122 34
+L0 3 266
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R2
+n@t@x_elements_@v@c0_tb

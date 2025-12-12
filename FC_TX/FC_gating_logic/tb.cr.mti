@@ -1,0 +1,15 @@
+{D:/eng/GP2025/RTL/FC - FSM/FC_TX/FC_gating_logic/FC_gating_logic.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/eng/GP2025/RTL/FC - FSM/FC_TX/FC_gating_logic/FC_gating_logic.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module fc_gating_logic
+
+Top level modules:
+	fc_gating_logic
+
+} {} {}} {D:/eng/GP2025/RTL/FC - FSM/FC_TX/FC_gating_logic/tb.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/eng/GP2025/RTL/FC - FSM/FC_TX/FC_gating_logic/tb.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module tb_fc_gating_logic
+
+Top level modules:
+	tb_fc_gating_logic
+
+} {} {}}

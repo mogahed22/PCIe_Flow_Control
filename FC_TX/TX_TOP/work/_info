@@ -1,0 +1,203 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/eng/GP2025/RTL/FC - FSM/FC_TX/FC_gating_logic
+T_opt
+!s110 1751447777
+V=EEPDV2oP<TW_4o`nRBRP2
+04 6 4 work TOP_tb fast 0
+=1-38f3ab9a8c30-6864f8e0-394-2e18
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vcredit_limit_controller
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1751447775
+!i10b 1
+!s100 WAmJLenL9[faV6IiHFfWk1
+IEcj?m^Hc5cUDdOmIbHl1X1
+S1
+Z4 dD:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP
+w1751447026
+8credits_limit_controller.sv
+Fcredits_limit_controller.sv
+!i122 65
+L0 1 145
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1751447775.000000
+Z8 !s107 TOP_tb.sv|TOP.sv|FC_gating_logic_decoders.sv|FC_gating_logic.sv|credits_limit_controller.sv|buffer.sv|
+Z9 !s90 -reportprogress|300|buffer.sv|credits_limit_controller.sv|FC_gating_logic.sv|FC_gating_logic_decoders.sv|TOP.sv|TOP_tb.sv|
+!i113 0
+Z10 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vfc_gating_logic
+R2
+R3
+!i10b 1
+!s100 =mB`CBzj[OoWWfeNWl3=>1
+Im03d`Qg<oSI`]VdccEdmd2
+S1
+R4
+w1751447770
+8FC_gating_logic.sv
+FFC_gating_logic.sv
+!i122 65
+L0 1 165
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
+vfc_gating_logic_decoders
+R2
+R3
+!i10b 1
+!s100 @bP4^;Khb3_IicGafSEfD3
+IBhIZ0VAb[F4cMON3XFVPo3
+S1
+R4
+w1751447589
+8FC_gating_logic_decoders.sv
+FFC_gating_logic_decoders.sv
+!i122 65
+L0 1 229
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
+vfifo_tlp_buffer
+R2
+R3
+!i10b 1
+!s100 `NhW5^PFH3KH5e?<lFh_P0
+IYN0dc_l`b<gf2e@QIbAU>2
+S1
+R4
+w1751383063
+8buffer.sv
+Fbuffer.sv
+!i122 65
+L0 1 139
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
+vTOP
+R2
+R3
+!i10b 1
+!s100 MUOSOAQQ5<YWgH5olf9PT3
+I<Zi8Ii1F?INPEKz2dE7U22
+S1
+R4
+w1751447694
+8TOP.sv
+FTOP.sv
+!i122 65
+L0 1 125
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
+n@t@o@p
+vTOP_tb
+R2
+R3
+!i10b 1
+!s100 >eNcR3dCRIQg41`?i:a4_1
+IAoR<2fzG5MM5;hU9QFCUK3
+S1
+R4
+w1751447145
+8TOP_tb.sv
+FTOP_tb.sv
+!i122 65
+L0 4 248
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
+n@t@o@p_tb

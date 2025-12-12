@@ -1,0 +1,8 @@
+{D:/eng/GP2025/RTL/FC - FSM/FC_RX/nonposted_hdr&data_buffers.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/eng/GP2025/RTL/FC - FSM/FC_RX/nonposted_hdr&data_buffers.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module NPHD_receiver_buffer
+
+Top level modules:
+	NPHD_receiver_buffer
+
+} {} {}}

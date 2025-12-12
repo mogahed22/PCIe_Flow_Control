@@ -1,0 +1,244 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/eng/GP2025/RTL/FC/RX_main
+T_opt
+!s110 1746621989
+VNaI6hUjWDbdFG@ZV>=^SY3
+04 17 4 work tb_RX_element_VC0 fast 0
+=1-38f3ab9a8c30-681b5624-3c1-3a84
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vCD_receiver_buffer
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1746621987
+!i10b 1
+!s100 =U8<f[iUhbAnD>HF]3Ec72
+IXab`>o^EIiNk1L=iW[Ka=3
+S1
+R1
+w1746621983
+8CD_receiver_buffer.sv
+FCD_receiver_buffer.sv
+!i122 38
+Z5 L0 1 81
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z8 !s108 1746621987.000000
+Z9 !s107 RX_main_tb.sv|RX_main.v|CD_receiver_buffer.sv|CH_receiver_buffer.sv|NPD_receiver_buffer.sv|NPH_receiver_buffer.sv|PD_receiver_buffer.sv|PH_receiver_buffer.v|
+Z10 !s90 -reportprogress|300|PH_receiver_buffer.v|PD_receiver_buffer.sv|NPH_receiver_buffer.sv|NPD_receiver_buffer.sv|CH_receiver_buffer.sv|CD_receiver_buffer.sv|RX_main.v|RX_main_tb.sv|
+!i113 0
+Z11 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@c@d_receiver_buffer
+vCH_receiver_buffer
+R3
+R4
+!i10b 1
+!s100 [j=jEAY4B6fC15Z73kER>1
+I;zUZ1kzQ^Pg81AF95>l:c1
+S1
+R1
+w1746621977
+8CH_receiver_buffer.sv
+FCH_receiver_buffer.sv
+!i122 38
+R5
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+n@c@h_receiver_buffer
+vNPD_receiver_buffer
+R3
+R4
+!i10b 1
+!s100 9SgO=omB=chTVSdmTVIY:0
+Indb>F9^XV:jm5oF@^?Ubd2
+S1
+R1
+w1746621970
+8NPD_receiver_buffer.sv
+FNPD_receiver_buffer.sv
+!i122 38
+R5
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+n@n@p@d_receiver_buffer
+vNPH_receiver_buffer
+R3
+R4
+!i10b 1
+!s100 TTeJCz4?<04Rd?8YKFl^G0
+Ib`jYALcE8MbaUf>6RQLhO2
+S1
+R1
+w1746621963
+8NPH_receiver_buffer.sv
+FNPH_receiver_buffer.sv
+!i122 38
+R5
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+n@n@p@h_receiver_buffer
+vPD_receiver_buffer
+R3
+R4
+!i10b 1
+!s100 Gm:?4RX1?iUWohNYQ4IMf0
+IcofX1kPU6nOb;><0_0gdD2
+S1
+R1
+w1746621953
+8PD_receiver_buffer.sv
+FPD_receiver_buffer.sv
+!i122 38
+R5
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+n@p@d_receiver_buffer
+vPH_receiver_buffer
+R4
+!i10b 1
+!s100 ?BT7=4HMmTXN<T?b3DS8^3
+IN?oVSiL`K3?II<[Y:ie3`1
+R1
+w1746621938
+8PH_receiver_buffer.v
+FPH_receiver_buffer.v
+!i122 38
+R5
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+n@p@h_receiver_buffer
+vRX_element_VC0
+R4
+!i10b 1
+!s100 7UEFjlEF:iVKEBazB6RRa0
+IANcOffKFcZoKJQEVHLToP0
+R1
+w1746621339
+8RX_main.v
+FRX_main.v
+!i122 38
+L0 1 119
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+n@r@x_element_@v@c0
+vtb_RX_element_VC0
+R3
+R4
+!i10b 1
+!s100 e=2z_VMP3HN8a8?U=QgEk3
+IGd4Cn?P`UMlC4WQ7PXV@00
+S1
+R1
+w1746621861
+8RX_main_tb.sv
+FRX_main_tb.sv
+!i122 38
+L0 3 355
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+ntb_@r@x_element_@v@c0

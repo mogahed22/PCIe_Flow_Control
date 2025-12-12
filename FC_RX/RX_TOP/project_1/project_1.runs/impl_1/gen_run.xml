@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xcvu440-flga2892-3-e" LaunchTime="1751925895">
+  <File Type="PA-TCL" Name="RX_element_VC0.tcl"/>
+  <File Type="BITSTR-BMM" Name="RX_element_VC0_bd.bmm"/>
+  <File Type="REPORTS-TCL" Name="RX_element_VC0_reports.tcl"/>
+  <File Type="OPT-DCP" Name="RX_element_VC0_opt.dcp"/>
+  <File Type="OPT-DRC" Name="RX_element_VC0_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="RX_element_VC0.hwdef"/>
+  <File Type="PWROPT-DCP" Name="RX_element_VC0_pwropt.dcp"/>
+  <File Type="PLACE-DCP" Name="RX_element_VC0_placed.dcp"/>
+  <File Type="PLACE-IO" Name="RX_element_VC0_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="RX_element_VC0_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="RX_element_VC0_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="RX_element_VC0_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="RX_element_VC0_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BGN" Name="RX_element_VC0.bgn"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="RX_element_VC0_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="RX_element_VC0.bin"/>
+  <File Type="PHYSOPT-DCP" Name="RX_element_VC0_physopt.dcp"/>
+  <File Type="BITSTR-MSK" Name="RX_element_VC0.msk"/>
+  <File Type="ROUTE-ERROR-DCP" Name="RX_element_VC0_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="RX_element_VC0_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="RX_element_VC0_routed_bb.dcp"/>
+  <File Type="BITSTR-LTX" Name="RX_element_VC0.ltx"/>
+  <File Type="BITSTR-MMI" Name="RX_element_VC0.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="RX_element_VC0.sysdef"/>
+  <File Type="ROUTE-TIMING-PB" Name="RX_element_VC0_timing_summary_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="RX_element_VC0_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="RX_element_VC0_postroute_physopt_bb.dcp"/>
+  <File Type="BG-BIT" Name="RX_element_VC0.bit"/>
+  <File Type="BITSTR-RBT" Name="RX_element_VC0.rbt"/>
+  <File Type="BITSTR-NKY" Name="RX_element_VC0.nky"/>
+  <File Type="BG-DRC" Name="RX_element_VC0.drc"/>
+  <File Type="RDI-RDI" Name="RX_element_VC0.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../../RX_TOP_synth/compeletion_hdr_and_data_buffers.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../RX_TOP_synth/nonposted_hdr_and_data_buffers.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../RX_TOP_synth/posted_hdr_and_data_buffers.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../RX_TOP_synth/RX_main.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="RX_element_VC0"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../../RX_TOP_synth/basys_master.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2018"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

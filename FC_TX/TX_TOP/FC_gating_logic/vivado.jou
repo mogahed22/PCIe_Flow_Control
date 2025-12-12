@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Wed Jul  2 18:35:44 2025
+# Process ID: 11692
+# Current directory: D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent18168 D:\eng\GP2025\RTL\FC - FSM\FC_TX\TX_TOP\FC_gating_logic\FC_gating_logic.xpr
+# Log file: D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic/vivado.log
+# Journal file: D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/eng/GP2025/RTL/FC - FSM/FC_TX/TX_TOP/FC_gating_logic/FC_gating_logic.xpr}

@@ -1,0 +1,809 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Jul  8 00:58:11 2025
+# Process ID: 13364
+# Current directory: D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP/project_1/project_1.runs/synth_1
+# Command line: vivado.exe -log RX_element_VC0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RX_element_VC0.tcl
+# Log file: D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP/project_1/project_1.runs/synth_1/RX_element_VC0.vds
+# Journal file: D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP/project_1/project_1.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RX_element_VC0.tcl -notrace
+Command: synth_design -top RX_element_VC0 -part xcvu440-flga2892-3-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcvu440'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu440'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 10124 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 441.070 ; gain = 73.551
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'RX_element_VC0' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/RX_main.sv:1]
+	Parameter BYTES bound to: 8 - type: integer 
+	Parameter FIFO_DEPTH bound to: 1024 - type: integer 
+	Parameter DW bound to: 32 - type: integer 
+	Parameter DATA_IN_WIDTH bound to: 256 - type: integer 
+	Parameter DATA_WIDTH_MODIFIED bound to: 128 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'PHD_receiver_buffer' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:1]
+	Parameter BYTES bound to: 8 - type: integer 
+	Parameter FIFO_DEPTH bound to: 64 - type: integer 
+	Parameter DW bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 128 - type: integer 
+	Parameter BUFFER_TYPE bound to: 3'b000 
+	Parameter CREDIT bound to: 128 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+WARNING: [Synth 8-6104] Input port 'hdr_rd_en' has an internal driver [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:55]
+WARNING: [Synth 8-6104] Input port 'data_rd_en' has an internal driver [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:56]
+WARNING: [Synth 8-6014] Unused sequential element hdr_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:87]
+WARNING: [Synth 8-6014] Unused sequential element data_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:98]
+WARNING: [Synth 8-6014] Unused sequential element data_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:158]
+WARNING: [Synth 8-6014] Unused sequential element hdr_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:173]
+WARNING: [Synth 8-5788] Register hdr_mem_reg in module PHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register data_mem_reg in module PHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register data_wr_ptr_reg in module PHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:92]
+WARNING: [Synth 8-4767] Trying to implement RAM 'hdr_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "hdr_mem_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'data_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "data_mem_reg" dissolved into registers
+INFO: [Synth 8-6155] done synthesizing module 'PHD_receiver_buffer' (1#1) [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'NPHD_receiver_buffer' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:1]
+	Parameter BYTES bound to: 8 - type: integer 
+	Parameter FIFO_DEPTH bound to: 64 - type: integer 
+	Parameter DW bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 128 - type: integer 
+	Parameter BUFFER_TYPE bound to: 3'b000 
+	Parameter CREDIT bound to: 128 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+WARNING: [Synth 8-6014] Unused sequential element hdr_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:87]
+WARNING: [Synth 8-6014] Unused sequential element data_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:98]
+WARNING: [Synth 8-6014] Unused sequential element data_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:158]
+WARNING: [Synth 8-6014] Unused sequential element hdr_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:173]
+WARNING: [Synth 8-5788] Register hdr_mem_reg in module NPHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register data_mem_reg in module NPHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register data_wr_ptr_reg in module NPHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:92]
+WARNING: [Synth 8-4767] Trying to implement RAM 'hdr_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "hdr_mem_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'data_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "data_mem_reg" dissolved into registers
+INFO: [Synth 8-6155] done synthesizing module 'NPHD_receiver_buffer' (2#1) [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/nonposted_hdr_and_data_buffers.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'CHD_receiver_buffer' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:1]
+	Parameter BYTES bound to: 8 - type: integer 
+	Parameter FIFO_DEPTH bound to: 64 - type: integer 
+	Parameter DW bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 128 - type: integer 
+	Parameter BUFFER_TYPE bound to: 3'b000 
+	Parameter CREDIT bound to: 128 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_HDR bound to: 8 - type: integer 
+	Parameter CREDIT_LIMIT_WIDTH_DATA bound to: 12 - type: integer 
+WARNING: [Synth 8-6014] Unused sequential element hdr_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:87]
+WARNING: [Synth 8-6014] Unused sequential element data_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:98]
+WARNING: [Synth 8-6014] Unused sequential element data_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:158]
+WARNING: [Synth 8-6014] Unused sequential element hdr_error_flag_reg was removed.  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:173]
+WARNING: [Synth 8-5788] Register hdr_mem_reg in module CHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register data_mem_reg in module CHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register data_wr_ptr_reg in module CHD_receiver_buffer is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:92]
+WARNING: [Synth 8-4767] Trying to implement RAM 'hdr_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "hdr_mem_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'data_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "data_mem_reg" dissolved into registers
+INFO: [Synth 8-6155] done synthesizing module 'CHD_receiver_buffer' (3#1) [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/compeletion_hdr_and_data_buffers.sv:1]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/RX_main.sv:105]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/RX_main.sv:127]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/RX_main.sv:103]
+INFO: [Synth 8-6155] done synthesizing module 'RX_element_VC0' (4#1) [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/RX_main.sv:1]
+WARNING: [Synth 8-3331] design CHD_receiver_buffer has unconnected port data_rd_en
+WARNING: [Synth 8-3331] design NPHD_receiver_buffer has unconnected port data_rd_en
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 545.398 ; gain = 177.879
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 545.398 ; gain = 177.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 545.398 ; gain = 177.879
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xcvu440-flga2892-3-e
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/basys_master.xdc]
+WARNING: [Vivado 12-507] No nets matched 'clk_IBUF'. [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/basys_master.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/basys_master.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/basys_master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/basys_master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/RX_element_VC0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/RX_element_VC0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 1671.324 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1671.324 ; gain = 1303.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcvu440-flga2892-3-e
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1671.324 ; gain = 1303.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1671.324 ; gain = 1303.805
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "phdr_wr_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "phdr_wr_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "nphdr_wr_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "nphdr_wr_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "chdr_wr_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "chdr_wr_en" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:28 ; elapsed = 00:00:33 . Memory (MB): peak = 1671.324 ; gain = 1303.805
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------+------------+----------+
+|      |RTL Partition       |Replication |Instances |
++------+--------------------+------------+----------+
+|1     |RX_element_VC0__GB0 |           1|     35532|
+|2     |PHD_receiver_buffer |           1|     35267|
+|3     |CHD_receiver_buffer |           1|     35264|
+|4     |RX_element_VC0__GB3 |           1|       858|
++------+--------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 2     
+	   2 Input     12 Bit       Adders := 7     
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 5     
+	   2 Input      6 Bit       Adders := 12    
++---Registers : 
+	              128 Bit    Registers := 390   
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                6 Bit    Registers := 9     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 5     
+	   3 Input    128 Bit        Muxes := 2     
+	   4 Input    128 Bit        Muxes := 4     
+	   2 Input     13 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 20    
+	   2 Input      8 Bit        Muxes := 12    
+	   2 Input      1 Bit        Muxes := 399   
+	   6 Input      1 Bit        Muxes := 6     
+	   3 Input      1 Bit        Muxes := 9     
+	   4 Input      1 Bit        Muxes := 15    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module RX_element_VC0 
+Detailed RTL Component Info : 
++---Registers : 
+	              128 Bit    Registers := 6     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 2     
+	   3 Input    128 Bit        Muxes := 2     
+	   4 Input    128 Bit        Muxes := 4     
+	   6 Input      1 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 9     
+	   3 Input      1 Bit        Muxes := 9     
+	   4 Input      1 Bit        Muxes := 15    
+Module PHD_receiver_buffer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 3     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 4     
++---Registers : 
+	              128 Bit    Registers := 128   
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                6 Bit    Registers := 3     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 7     
+	   2 Input      8 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 130   
+Module CHD_receiver_buffer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 3     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 4     
++---Registers : 
+	              128 Bit    Registers := 128   
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                6 Bit    Registers := 3     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 7     
+	   2 Input      8 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 130   
+Module NPHD_receiver_buffer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 2     
+	   2 Input     12 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 4     
++---Registers : 
+	              128 Bit    Registers := 128   
+	               13 Bit    Registers := 1     
+	                9 Bit    Registers := 1     
+	                6 Bit    Registers := 3     
++---Muxes : 
+	   2 Input    128 Bit        Muxes := 1     
+	   2 Input     13 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 6     
+	   2 Input      8 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 130   
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2880 (col length:120)
+BRAMs: 5040 (col length: RAMB18 360 RAMB36 180)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[7] )
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[127]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[126]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[125]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[124]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[123]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[122]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[121]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[120]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[119]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[118]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[117]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[116]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[115]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[114]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[113]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[112]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[111]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[110]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[109]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[108]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[107]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[106]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[105]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[104]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[103]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[102]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[101]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[100]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[99]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[98]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[97]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[96]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[95]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[94]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[93]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[92]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[91]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[90]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[89]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[88]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[87]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[86]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[85]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[84]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[83]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[82]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[81]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[80]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[79]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[78]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[77]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[76]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[75]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[74]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[73]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[72]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[71]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[70]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[69]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[68]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[67]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[66]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[65]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[64]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[63]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[62]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[61]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[60]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[59]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[58]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[57]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[56]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[55]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[54]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[53]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[52]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[51]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[50]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[49]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[48]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[47]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[46]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[45]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[44]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[43]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[42]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[41]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[40]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[39]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[38]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[37]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[36]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[35]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[34]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[33]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[32]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[31]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[30]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[29]) is unused and will be removed from module PHD_receiver_buffer.
+WARNING: [Synth 8-3332] Sequential element (hdr_data_out_reg[28]) is unused and will be removed from module PHD_receiver_buffer.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+CRITICAL WARNING: [Synth 8-3352] multi-driven net hdr_rd_en with 1st driver pin 'posted_header_data_buffer/hdr_rd_en2_inferred/hdr_rd_en2' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:55]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net hdr_rd_en with 2nd driver pin 'posted_header_data_buffer/hdr_rd_en' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:1]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[127]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[126]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[125]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[124]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[123]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[122]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[121]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[120]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[119]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[118]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[117]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[116]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[115]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[114]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[113]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[112]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[111]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[110]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[109]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[108]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[107]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[106]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[105]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[104]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[103]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[102]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[101]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[100]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[99]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[98]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[97]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[96]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[95]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[94]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[93]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[92]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[91]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[90]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[89]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[88]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[87]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[86]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[85]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[84]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[83]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[82]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[81]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[80]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 1st driver pin 'posted_header_data_buffer/hdr_data_out_reg[79]__0/Q' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-3352] multi-driven net Q with 2nd driver pin 'GND' [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+INFO: [Common 17-14] Message 'Synth 8-3352' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+CRITICAL WARNING: [Synth 8-5559] multi-driven net Q is connected to constant driver, other driver is ignored [D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP_synth/posted_hdr_and_data_buffers.sv:65]
+INFO: [Common 17-14] Message 'Synth 8-5559' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (completion_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/data_credit_alloc_inferred/\data_credit_alloc_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/Non_posted_header_data_buffer/hdr_credit_alloc0_inferred/\hdr_credit_alloc_reg[7] )
+INFO: [Synth 8-3886] merging instance 'i_1/ch_data_in_reg[1]' (FDE) to 'i_1/ch_data_in_reg[3]'
+INFO: [Synth 8-3886] merging instance 'i_1/ch_data_in_reg[2]' (FDE) to 'i_1/ch_data_in_reg[4]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\ch_data_in_reg[4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (i_1/chdr_wr_en_reg)
+INFO: [Synth 8-3886] merging instance 'i_1/nph_data_in_reg[3]' (FDE) to 'i_1/nph_data_in_reg[4]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\nph_data_in_reg[4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (i_1/nphdr_wr_en_reg)
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:39 . Memory (MB): peak = 1671.324 ; gain = 1303.805
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:42 ; elapsed = 00:00:50 . Memory (MB): peak = 1677.125 ; gain = 1309.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:50 . Memory (MB): peak = 1677.125 ; gain = 1309.605
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:42 ; elapsed = 00:00:50 . Memory (MB): peak = 1677.262 ; gain = 1309.742
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |OBUF |   840|
++------+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |   840|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 2722 critical warnings and 50964 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:26 . Memory (MB): peak = 1678.598 ; gain = 185.152
+Synthesis Optimization Complete : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1678.598 ; gain = 1311.078
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+92 Infos, 132 Warnings, 201 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:01:05 . Memory (MB): peak = 1816.164 ; gain = 1509.672
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'D:/eng/GP2025/RTL/FC - FSM/FC_RX/RX_TOP/project_1/project_1.runs/synth_1/RX_element_VC0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file RX_element_VC0_utilization_synth.rpt -pb RX_element_VC0_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1816.164 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Jul  8 00:59:25 2025...
